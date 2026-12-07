@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Tintenkobold, founder of https://www.meteopool.org
-- 💻 E-commerce and SEO for a living
 - 🌀 Interested in severe weather, weather data and visualization
 - ⚡ Active storm chaser since 2006
-- 👀 Also interested in: History, gaming, nature, technology, stock trading
+- 💻 E-commerce and SEO to pay the bills
+- 👀 Also interested in: History, gaming, nature, technology, stock trading, OSINT, photography
 - 📫 How to reach me: Discord, search for user "Tintenkobold"
